@@ -1,0 +1,80 @@
+{
+  "theme": {
+    "primary": "#0f0e0c",
+    "accent": "#9a6f11",
+    "accentSoft": "#fef9e7",
+    "background": "#fafaf9",
+    "surface": "#ffffff",
+    "muted": "#57534e"
+  },
+  "business": {
+    "name": "Groomed Glory Unisex Salon",
+    "tagline": "Hair, Grooming & Styling in Bootle, Liverpool",
+    "category": "Unisex Hair & Grooming Salon",
+    "badge": "Bootle, Liverpool L20 · Walk-ins & Bookings Welcome",
+    "phoneDisplay": "+44 (0) 785 7393 067",
+    "phoneHref": "+447857393067",
+    "whatsappNumber": "447857393067",
+    "whatsappMessage": "Hi Groomed Glory! I'd like to book an appointment.",
+    "email": "",
+    "address": "Bootle, Liverpool L20 7BY, UK",
+    "mapsUrl": "https://maps.google.com/?q=Bootle+Liverpool+L20+7BY+UK",
+    "bookingUrl": "#contact",
+    "instagramUrl": "",
+    "facebookUrl": ""
+  },
+  "hero": {
+    "headline": "Sharp cuts & effortless style, right in Bootle.",
+    "subheadline": "Tailored hair, grooming, and styling services for men and women in Liverpool L20. Fast WhatsApp or phone booking with clear, upfront pricing.",
+    "primaryCta": "Book on WhatsApp",
+    "secondaryCta": "Call the Salon",
+    "highlightLabel": "Direct Booking",
+    "highlightText": "Message or call to lock in your slot"
+  },
+  "trustBadges": [
+    { "value": "Unisex", "label": "Men's & Women's Styling" },
+    { "value": "L20 7BY", "label": "Local Bootle Salon" },
+    { "value": "Upfront", "label": "Clear Service Rates" },
+    { "value": "Fast", "label": "WhatsApp & Phone Booking" }
+  ],
+  "about": {
+    "heading": "Friendly, detail-focused grooming for every client.",
+    "body": "Groomed Glory Unisex Salon offers dependable haircuts, fades, styling, and grooming in Bootle, Liverpool. Whether you're stopping in for a quick tidy-up or a full fresh look, you'll get unhurried service and clean results.",
+    "points": [
+      "Unisex cuts, fades, trims, and styling tailored to you",
+      "Clean, welcoming space in Bootle (L20 7BY)",
+      "Direct WhatsApp and phone booking with quick replies",
+      "Consistent quality and straightforward pricing"
+    ]
+  },
+  "services": [
+    {
+      "category": "Haircuts & Fades",
+      "items": [
+        { "name": "Men's Haircut & Style", "duration": "30–45 min", "price": "Ask on WhatsApp", "note": "Scissor cut or clipper fade with finish" },
+        { "name": "Women's Cut & Finish", "duration": "45–60 min", "price": "Ask on WhatsApp", "note": "Wash, tailored cut & blow-dry finish" },
+        { "name": "Kids' Trim", "duration": "25–30 min", "price": "Ask on WhatsApp", "note": "Gentle, neat cuts for children" }
+      ]
+    },
+    {
+      "category": "Beard & Grooming",
+      "items": [
+        { "name": "Beard Trim & Shape", "duration": "20–30 min", "price": "Ask on WhatsApp", "note": "Clean lineup and conditioning finish" },
+        { "name": "Haircut + Beard Combo", "duration": "60 min", "price": "Ask on WhatsApp", "note": "Full refresh in one appointment" },
+        { "name": "Hot Towel Shave / Tidy", "duration": "25 min", "price": "Ask on WhatsApp", "note": "Relaxing grooming add-on" }
+      ]
+    },
+    {
+      "category": "Styling & Care",
+      "items": [
+        { "name": "Blow-Dry & Styling", "duration": "35–45 min", "price": "Ask on WhatsApp", "note": "Smooth, sleek, or occasion-ready look" },
+        { "name": "Hair Treatments", "duration": "30 min", "price": "Ask on WhatsApp", "note": "Hydration and scalp care options" }
+      ]
+    }
+  ],
+  "hours": [
+    { "day": "Monday – Saturday", "time": "Confirm via WhatsApp / Phone" },
+    { "day": "Sunday", "time": "Confirm via WhatsApp / Phone" }
+  ],
+  "footerNote": "Groomed Glory Unisex Salon · Bootle, Liverpool L20 7BY, UK."
+}
