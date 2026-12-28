@@ -1,15 +1,15 @@
 :root {
-  --obsidian: #090807;
-  --obsidian-soft: #12100e;
-  --obsidian-elevated: #171411;
-  --gold: #d4af37;
-  --gold-light: #e8c86e;
-  --gold-muted: rgba(212, 175, 55, 0.22);
-  --ivory: #f7f3eb;
-  --ivory-muted: #c9c1b2;
-  --ivory-dim: #978f80;
-  --hairline: rgba(212, 175, 55, 0.18);
-  --hairline-subtle: rgba(247, 243, 235, 0.08);
+  --obsidian: #071411;
+  --obsidian-soft: #0a1c17;
+  --obsidian-elevated: #0e241e;
+  --gold: #d8ba73;
+  --gold-light: #e8d094;
+  --gold-muted: rgba(216, 186, 115, 0.22);
+  --ivory: #f6f2e9;
+  --ivory-muted: #b7c2bc;
+  --ivory-dim: #8c9c94;
+  --hairline: rgba(216, 186, 115, 0.18);
+  --hairline-subtle: rgba(246, 242, 233, 0.08);
 }
 
 * {
@@ -40,8 +40,8 @@ body {
 /* Architectural hairline grid background */
 .hero-grid {
   background-image:
-    linear-gradient(to right, rgba(212, 175, 55, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(212, 175, 55, 0.045) 1px, transparent 1px);
+    linear-gradient(to right, rgba(216, 186, 115, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(216, 186, 115, 0.045) 1px, transparent 1px);
   background-size: 72px 72px;
   mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 35%, transparent 100%);
   -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 35%, transparent 100%);
@@ -60,31 +60,31 @@ body {
 }
 
 .ambient-gold {
-  background: radial-gradient(circle, rgba(212, 175, 55, 0.24) 0%, rgba(212, 175, 55, 0.06) 42%, transparent 72%);
+  background: radial-gradient(circle, rgba(216, 186, 115, 0.24) 0%, rgba(216, 186, 115, 0.06) 42%, transparent 72%);
   animation: goldDrift 14s ease-in-out infinite;
 }
 
 /* Gold gradient button shimmer */
 .btn-gold {
-  background: linear-gradient(135deg, #e8c86e 0%, #d4af37 55%, #b99124 100%);
-  color: #090807;
+  background: linear-gradient(135deg, #e8d094 0%, #d8ba73 55%, #b8974f 100%);
+  color: #071411;
   transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
 }
 
 .btn-gold:hover {
   filter: brightness(1.06);
-  box-shadow: 0 10px 30px -10px rgba(212, 175, 55, 0.45);
+  box-shadow: 0 10px 30px -10px rgba(216, 186, 115, 0.45);
   transform: translateY(-1px);
 }
 
 .btn-outline-gold {
-  border: 1px solid rgba(212, 175, 55, 0.45);
+  border: 1px solid rgba(216, 186, 115, 0.45);
   color: var(--ivory);
   transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
 }
 
 .btn-outline-gold:hover {
-  background-color: rgba(212, 175, 55, 0.1);
+  background-color: rgba(216, 186, 115, 0.1);
   border-color: var(--gold-light);
   color: var(--gold-light);
 }
@@ -96,12 +96,12 @@ body {
 }
 
 .menu-item:hover {
-  background-color: rgba(212, 175, 55, 0.045);
+  background-color: rgba(216, 186, 115, 0.045);
 }
 
 .leader-dots {
   flex: 1 1 auto;
-  border-bottom: 1px dotted rgba(212, 175, 55, 0.35);
+  border-bottom: 1px dotted rgba(216, 186, 115, 0.35);
   margin: 0 0.75rem 0.35rem;
   min-width: 1.5rem;
 }
@@ -114,13 +114,13 @@ body {
 }
 
 .menu-tab:hover {
-  border-color: rgba(212, 175, 55, 0.4);
+  border-color: rgba(216, 186, 115, 0.4);
   color: var(--ivory);
 }
 
 .menu-tab.is-active {
   border-color: var(--gold);
-  background-color: rgba(212, 175, 55, 0.14);
+  background-color: rgba(216, 186, 115, 0.14);
   color: var(--gold-light);
 }
 
@@ -156,10 +156,10 @@ body {
   width: 100%;
   transform-origin: 0 50%;
   transform: scaleX(0);
-  background: linear-gradient(90deg, #9a6f11, #e8c86e, #d4af37);
+  background: linear-gradient(90deg, #9c7d36, #e8d094, #d8ba73);
   z-index: 60;
   pointer-events: none;
-  box-shadow: 0 0 10px rgba(212, 175, 55, 0.55);
+  box-shadow: 0 0 10px rgba(216, 186, 115, 0.55);
 }
 
 /* Full-page fixed WebGL canvas */
@@ -190,12 +190,12 @@ body {
 
 .marquee-outline {
   color: transparent;
-  -webkit-text-stroke: 1px rgba(212, 175, 55, 0.55);
+  -webkit-text-stroke: 1px rgba(216, 186, 115, 0.55);
   transition: color 0.3s ease, -webkit-text-stroke-color 0.3s ease;
 }
 
 .marquee-wrap:hover .marquee-outline {
-  -webkit-text-stroke-color: rgba(232, 200, 110, 0.85);
+  -webkit-text-stroke-color: rgba(232, 208, 148, 0.85);
 }
 
 /* 3D Perspective Tilt Cards with specular gold sheen */
@@ -214,7 +214,7 @@ body {
   opacity: var(--sheen-opacity, 0);
   background: radial-gradient(
     420px circle at var(--sheen-x, 50%) var(--sheen-y, 50%),
-    rgba(232, 200, 110, 0.14),
+    rgba(232, 208, 148, 0.14),
     transparent 60%
   );
   transition: opacity 0.3s ease;
